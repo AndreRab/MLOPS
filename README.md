@@ -13,10 +13,10 @@ This course covers essential MLOps concepts and practices, from development to d
 3. [Data processing](lab03) - Polars
 4. [Vector databases](lab04) - pgvectorscale, SQLAlchemy, Milvus
 5. [Versioning](lab05) - DVC, MLFlow
-6. [ML testing & data-centric AI](lab06) - CleanLab, Giskard, Captum, SHAP
-7. [Model optimization for inference](lab07) - PyTorch optimization, ONNX, ONNX Runtime
-8. [Monitoring & drift detection](lab08) - Evidently, NannyML
-9. [Introduction to cloud computing](lab09) - AWS services
+6. [ML testing & data-centric AI](lab06) - Pandera, CleanLab, basal decision model, LangTest, Captum
+7. [Model optimization for inference](lab07) - torch.profiler, torch.compile, ONNX Runtime, quantization, KV cache
+8. [Monitoring & drift detection](lab08) - Evidently, River, label-free performance estimation, drift explanation with SLMs
+9. [Cloud deployment on AWS](lab09) - ECR, S3, VPC, ECS Fargate, load balancing, autoscaling, Locust
 10. [Infrastructure as Code (IaC)](lab10) - Terraform
 11. [Deployment & CI/CD](lab11) - GitHub Actions
 12. [ML pipelines](lab12) - Apache Airflow
